@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778136686370",
+    "project_id": "fir-rest-c9b36",
+    "storage_bucket": "fir-rest-c9b36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778136686370:android:6332fb9b21071f6ade9f7b",
+        "android_client_info": {
+          "package_name": "com.example.firebaserest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxkCIOPM23oyeatohA-Zz9rZK7rPme3ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
